@@ -1,0 +1,234 @@
+{
+  "hotelName": "Ananda Homestay",
+  "slug": "ananda-homestay",
+  "template": "tropical",
+  "data": {
+    "name": "Ananda Homestay",
+    "zone": "Ahangama",
+    "phone": "071 813 6950",
+    "booking_url": "https://www.booking.com/searchresults.html?ss=Ananda+Homestay+Sri+Lanka",
+    "booking_search": "https://www.booking.com/searchresults.html?ss=Ananda+Homestay+Sri+Lanka",
+    "instagram": "",
+    "google_maps_url": "https://maps.google.com/?cid=3729735413634304873&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA",
+    "rating": 5,
+    "reviews_count": 2,
+    "address": "Mahavihara, Dewata Road, Ahangama 80650, Sri Lanka"
+  },
+  "options": {
+    "static": true,
+    "skipPhotos": false,
+    "deploy": false
+  },
+  "content": {
+    "siteSettings": {
+      "name": "Ananda Homestay",
+      "tagline": "Your escape in Ahangama, Sri Lanka",
+      "contact": {
+        "phone": "071 813 6950",
+        "whatsapp": "0718136950",
+        "email": "info@ananda-homestay.com",
+        "address": "Mahavihara, Dewata Road, Ahangama 80650, Sri Lanka"
+      },
+      "booking": {
+        "url": "https://www.booking.com/hotel/lk/zinera-homestay.html",
+        "buttonText": "Book Now"
+      },
+      "social": {
+        "instagram": "",
+        "googleMaps": "https://maps.google.com/?cid=3729735413634304873&g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA"
+      },
+      "seo": {
+        "title": "Ananda Homestay | Beachfront Hotel in Ahangama, Sri Lanka",
+        "description": "Experience paradise at Ananda Homestay. Steps from the beach Ahangama, Sri Lanka. Perfect for surfers and beach lovers."
+      },
+      "mainImage": "/images/hotel/photo-01.jpg"
+    },
+    "homepage": {
+      "hero": {
+        "title": "Welcome to Ananda Homestay",
+        "subtitle": "Your beachfront escape in Ahangama",
+        "ctaText": "Book Your Stay",
+        "ctaUrl": "https://www.booking.com/hotel/lk/zinera-homestay.html",
+        "backgroundImage": "/images/hotel/photo-01.jpg"
+      },
+      "about": {
+        "title": "About Us",
+        "description": "Nestled along the beautiful coast of Ahangama, Ananda Homestay offers an unforgettable experience in Sri Lanka's southern coast. Whether you're here for world-class surf breaks or simply to unwind by the ocean, we provide the perfect blend of comfort and authentic Sri Lankan hospitality.",
+        "image": "/images/hotel/photo-02.jpg"
+      },
+      "features": [
+        {
+          "title": "Beachfront Location",
+          "description": "Steps away from pristine sandy beaches",
+          "icon": "location"
+        },
+        {
+          "title": "Local Experience",
+          "description": "Immerse yourself in authentic Sri Lankan culture and cuisine",
+          "icon": "culture"
+        },
+        {
+          "title": "Surf Paradise",
+          "description": "Access to world-renowned surf breaks",
+          "icon": "surf"
+        }
+      ],
+      "gallery": {
+        "title": "Gallery",
+        "subtitle": "Discover our paradise",
+        "images": [
+          {
+            "src": "/images/hotel/photo-01.jpg",
+            "alt": "Ananda Homestay - Photo 1",
+            "caption": "Ananda Homestay"
+          },
+          {
+            "src": "/images/hotel/photo-02.jpg",
+            "alt": "Ananda Homestay - Photo 2",
+            "caption": "Ananda Homestay - Vue 2"
+          },
+          {
+            "src": "/images/hotel/photo-03.jpg",
+            "alt": "Ananda Homestay - Photo 3",
+            "caption": "Ananda Homestay - Vue 3"
+          },
+          {
+            "src": "/images/hotel/photo-04.jpg",
+            "alt": "Ananda Homestay - Photo 4",
+            "caption": "Ananda Homestay - Vue 4"
+          },
+          {
+            "src": "/images/hotel/photo-05.jpg",
+            "alt": "Ananda Homestay - Photo 5",
+            "caption": "Ananda Homestay - Vue 5"
+          },
+          {
+            "src": "/images/hotel/photo-06.jpg",
+            "alt": "Ananda Homestay - Photo 6",
+            "caption": "Ananda Homestay - Vue 6"
+          },
+          {
+            "src": "/images/hotel/photo-07.jpg",
+            "alt": "Ananda Homestay - Photo 7",
+            "caption": "Ananda Homestay - Vue 7"
+          },
+          {
+            "src": "/images/hotel/photo-08.jpg",
+            "alt": "Ananda Homestay - Photo 8",
+            "caption": "Ananda Homestay - Vue 8"
+          },
+          {
+            "src": "/images/hotel/photo-09.jpg",
+            "alt": "Ananda Homestay - Photo 9",
+            "caption": "Ananda Homestay - Vue 9"
+          },
+          {
+            "src": "/images/hotel/photo-10.jpg",
+            "alt": "Ananda Homestay - Photo 10",
+            "caption": "Ananda Homestay - Vue 10"
+          },
+          {
+            "src": "/images/hotel/photo-11.jpg",
+            "alt": "Ananda Homestay - Photo 11",
+            "caption": "Ananda Homestay - Vue 11"
+          },
+          {
+            "src": "/images/hotel/photo-12.jpg",
+            "alt": "Ananda Homestay - Photo 12",
+            "caption": "Ananda Homestay - Vue 12"
+          }
+        ]
+      },
+      "cta": {
+        "title": "Ready for Paradise?",
+        "description": "Book your stay at Ananda Homestay and discover the magic of Ahangama.",
+        "buttonText": "Check Availability",
+        "buttonUrl": "https://www.booking.com/hotel/lk/zinera-homestay.html",
+        "backgroundImage": "/images/hotel/photo-12.jpg"
+      }
+    },
+    "footer": {
+      "copyright": "2026 Ananda Homestay. All rights reserved.",
+      "address": "Mahavihara, Dewata Road, Ahangama 80650, Sri Lanka",
+      "phone": "071 813 6950"
+    },
+    "gallery": [
+      {
+        "src": "/images/hotel/photo-01.jpg",
+        "alt": "Ananda Homestay - Photo 1",
+        "caption": "Ananda Homestay"
+      },
+      {
+        "src": "/images/hotel/photo-02.jpg",
+        "alt": "Ananda Homestay - Photo 2",
+        "caption": "Ananda Homestay - Vue 2"
+      },
+      {
+        "src": "/images/hotel/photo-03.jpg",
+        "alt": "Ananda Homestay - Photo 3",
+        "caption": "Ananda Homestay - Vue 3"
+      },
+      {
+        "src": "/images/hotel/photo-04.jpg",
+        "alt": "Ananda Homestay - Photo 4",
+        "caption": "Ananda Homestay - Vue 4"
+      },
+      {
+        "src": "/images/hotel/photo-05.jpg",
+        "alt": "Ananda Homestay - Photo 5",
+        "caption": "Ananda Homestay - Vue 5"
+      },
+      {
+        "src": "/images/hotel/photo-06.jpg",
+        "alt": "Ananda Homestay - Photo 6",
+        "caption": "Ananda Homestay - Vue 6"
+      },
+      {
+        "src": "/images/hotel/photo-07.jpg",
+        "alt": "Ananda Homestay - Photo 7",
+        "caption": "Ananda Homestay - Vue 7"
+      },
+      {
+        "src": "/images/hotel/photo-08.jpg",
+        "alt": "Ananda Homestay - Photo 8",
+        "caption": "Ananda Homestay - Vue 8"
+      },
+      {
+        "src": "/images/hotel/photo-09.jpg",
+        "alt": "Ananda Homestay - Photo 9",
+        "caption": "Ananda Homestay - Vue 9"
+      },
+      {
+        "src": "/images/hotel/photo-10.jpg",
+        "alt": "Ananda Homestay - Photo 10",
+        "caption": "Ananda Homestay - Vue 10"
+      },
+      {
+        "src": "/images/hotel/photo-11.jpg",
+        "alt": "Ananda Homestay - Photo 11",
+        "caption": "Ananda Homestay - Vue 11"
+      },
+      {
+        "src": "/images/hotel/photo-12.jpg",
+        "alt": "Ananda Homestay - Photo 12",
+        "caption": "Ananda Homestay - Vue 12"
+      }
+    ]
+  },
+  "bookingUrl": "https://www.booking.com/hotel/lk/zinera-homestay.html",
+  "photos": [
+    "photo-01.jpg",
+    "photo-02.jpg",
+    "photo-03.jpg",
+    "photo-04.jpg",
+    "photo-05.jpg",
+    "photo-06.jpg",
+    "photo-07.jpg",
+    "photo-08.jpg",
+    "photo-09.jpg",
+    "photo-10.jpg",
+    "photo-11.jpg",
+    "photo-12.jpg"
+  ],
+  "generatedAt": "2026-01-06T23:27:48.742Z"
+}
